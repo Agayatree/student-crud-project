@@ -1,0 +1,25 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "sonu",
+      "place": "dhenkanal",
+      "contact": "65954968546",
+      "gmail": "gayatree@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "lishu",
+      "place": "dkl",
+      "contact": "65954968546",
+      "gmail": "lishu@gmail.com"
+    },
+    {
+      "id": "45",
+      "name": "gayatree",
+      "place": "dkl",
+      "contact": "456987266",
+      "gmail": "gayatree0204@gmail.com"
+    }
+  ]
+}

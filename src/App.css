@@ -1,0 +1,129 @@
+/* --- 1. Global Container (The White Card) --- */
+.container {
+    max-width: 800px;
+    margin: 50px auto; /* Centers the card horizontally */
+    padding: 20px;
+    background-color: #fff; /* White background */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    font-family: sans-serif;
+}
+
+/* --- 2. Header Row (Button & Heading Alignment) --- */
+.header-row {
+    display: flex;
+    justify-content: space-between; /* Puts max space between the two items */
+    align-items: center;
+    margin-bottom: 25px; /* Creates the gap between header and table */
+}
+
+/* --- 3. Heading Underline --- */
+.table-heading {
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #5d3f8e; /* Purple underline */
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* --- 4. Table Header (The Purple Bar) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #5d3f8e; /* The main purple color */
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-weight: normal; 
+    text-transform: uppercase;
+}
+
+/* --- 5. Table Body and Buttons --- */
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Base style for all buttons/links with the 'btn' class */
+.btn {
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    border: none;
+    display: inline-block;
+    margin: 0 3px;
+    transition: background-color 0.3s ease; /* For smooth hover */
+}
+
+/* Specific Button Colors & Hover */
+.btn-add {
+    background-color: #5d3f8e; /* Add Student Button */
+}
+.btn-add:hover {
+    background-color: #4a336e; 
+}
+
+.btn-info {
+    background-color: #00bcd4; /* View Button */
+}
+.btn-info:hover {
+    background-color: #0097a7; 
+}
+
+.btn-primary {
+    background-color: #9c27b0; /* Edit Button */
+}
+.btn-primary:hover {
+    background-color: #7b1fa2; 
+}
+
+.btn-danger {
+    background-color: #f44336; /* Delete Button */
+}
+.btn-danger:hover {
+    background-color: #d32f2f; 
+}
+.btn-save {
+  background-color: rgb(104, 42, 145);
+}
+
+.btn-back {
+  background-color: rgb(35, 10, 11);
+}
+.content-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between each input group */
+}
+
+/* Make label and input take full width */
+.content-box label {
+    display: block; /* Ensures label takes its own line */
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px; /* Space between label and input */
+}
+
+.content-box input[type="text"],
+.content-box input[type="number"] {
+    width: 100%; /* Full width within the content-box */
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important: keeps padding inside the 100% width */
+}
+
+/* --- Button Styling --- */
+/* Target the div holding the buttons (assuming it's the last div in the form) */
+form > div:last-child {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
